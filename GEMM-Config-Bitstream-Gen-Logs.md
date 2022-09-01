@@ -37,4 +37,8 @@ _ISSUE#01_
 error: [synth 8-2715] syntax error near "dpi-c
 ```
 Solution
-1. Empty SimDRAM.v (open, ctrl + a, del)
+1. GoTo fpga/generated-src/chipyard.fpga.arty.ArtyFPGATestHarness.GemminiCustomConfig
+2. Empty SimDRAM.v (open, ctrl + a, del)
+3. Open chipyard.fpga.arty.ArtyFPGATestHarness.GemminiCustomConfig.harness.v
+4. del the part containing SimDRAM module instance
+5. then run `make SUB_PROJECT=arty CONFIG=GemminiCustomConfig bitstream` again.
