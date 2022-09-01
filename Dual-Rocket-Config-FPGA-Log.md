@@ -1,4 +1,4 @@
-_Config #01: Quad Core_
+_Config #02: Dual Core_
 ```scala
 class DualRocketConfigFPGA extends Config(
   new WithArtyTweaks ++
